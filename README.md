@@ -4,17 +4,18 @@
 
 **Decrypt and inspect Threads' full HTTPS traffic on a stock, non-rooted Android device — 2026 working build.**
 
-[![Download APK](https://img.shields.io/badge/⬇_Download_APK_(v452.0.0.50.64)-000000?style=for-the-badge&logo=threads&logoColor=white)](../../releases/latest)
+[![Download APK](https://img.shields.io/badge/⬇_Download_APK_(v458.0.0.54.164)-000000?style=for-the-badge&logo=threads&logoColor=white)](../../releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
 
 ![Android](https://img.shields.io/badge/Android_10--14+-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![ARM64](https://img.shields.io/badge/arm64--v8a-blue?style=flat-square)
-![Version](https://img.shields.io/badge/Threads-v452.0.0.50.64-000000?style=flat-square&logo=threads&logoColor=white)
+![Version](https://img.shields.io/badge/Threads-v458.0.0.54.164-000000?style=flat-square&logo=threads&logoColor=white)
 ![Root](https://img.shields.io/badge/Root-Not_Required-brightgreen?style=flat-square)
 
 🔓 Pinning defeated&nbsp;&nbsp;·&nbsp;&nbsp;🔐 Login capture&nbsp;&nbsp;·&nbsp;&nbsp;📰 Feed & posts&nbsp;&nbsp;·&nbsp;&nbsp;📱 No root
 
-<img width="586" height="793" alt="Image" src="https://github.com/user-attachments/assets/4174e3b8-0b5e-4d42-80de-4df14275bfce" />
+<img width="1194" height="740" alt="image" src="https://github.com/user-attachments/assets/8a363ed3-2ffe-4ec6-aae8-42e7d137b11a" />
+
 
 </div>
 
@@ -27,7 +28,7 @@
 
 | App | Package | Version | ABI |
 |:----|:--------|:-------:|:---:|
-| **Threads for Android** | `com.instagram.barcelona` | `452.0.0.50.64` | `arm64-v8a` |
+| **Threads for Android** | `com.instagram.barcelona` | `458.0.0.54.164` | `arm64-v8a` |
 
 ---
 
