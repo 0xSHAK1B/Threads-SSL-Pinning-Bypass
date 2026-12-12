@@ -14,7 +14,8 @@
 
 🔓 Pinning defeated&nbsp;&nbsp;·&nbsp;&nbsp;🔐 Login capture&nbsp;&nbsp;·&nbsp;&nbsp;📰 Feed & posts&nbsp;&nbsp;·&nbsp;&nbsp;📱 No root
 
-<img width="1194" height="740" alt="image" src="https://github.com/user-attachments/assets/8a363ed3-2ffe-4ec6-aae8-42e7d137b11a" />
+<img width="1320" height="740" alt="image" src="https://github.com/user-attachments/assets/5b56ba66-bd19-4bbd-863b-541ec52f50c1" />
+
 
 
 </div>
